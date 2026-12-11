@@ -1,10 +1,24 @@
 [
   {
+    "date": "2026-11-28",
+    "location": "Barrio de La Palma, Málaga capital",
+    "description": "La Policía Nacional detuvo a dos hombres tras unos disparos efectuados desde la ventana de una vivienda; no constaron heridos y se intervinieron una escopeta y un arma larga de balines.",
+    "source_name": "Málaga Hoy",
+    "source_link": "https://www.malagahoy.es/malaga/detenidos-disparar-ventana-vivienda-malaga_0_2008656016.html"
+  },
+  {
     "date": "2026-10-20",
     "location": "Centro de Málaga capital",
     "description": "Así se desencadenó el apuñalamiento en el Centro de Málaga",
     "source_name": "Diario SUR",
     "source_link": "https://www.diariosur.es/sucesos/tio-empezo-decirnos-iba-botar-sangre-desencadeno-20261019083720-nt.html"
+  },
+  {
+    "date": "2026-10-17",
+    "location": "Calle Esquilo, distrito de Teatinos, Málaga capital",
+    "description": "Un hombre efectuó dos disparos intimidatorios en la zona de El Cónsul. No hubo heridos y la Policía localizó dos vainas y el vehículo utilizado para huir.",
+    "source_name": "Málaga Hoy",
+    "source_link": "https://www.malagahoy.es/malaga/disparos-consul-malaga-policia-vehiculo_0_2008274377.html"
   },
   {
     "date": "2026-09-22",
