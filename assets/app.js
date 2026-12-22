@@ -67,6 +67,36 @@
     return li;
   }
 
+  function renderCards(items, listId) {
+    const list = el('ul', 'cards');
+    list.id = listId;
+    items.forEach(function (item, index) {
+      const card = renderCard(item);
+      if (index >= 3) card.hidden = true;
+      list.appendChild(card);
+    });
+
+    if (items.length <= 3) return list;
+
+    const button = el('button', 'show-more-button', 'Mostrar más');
+    button.type = 'button';
+    button.setAttribute('aria-controls', listId);
+    button.setAttribute('aria-expanded', 'false');
+    button.addEventListener('click', function () {
+      const expanded = button.getAttribute('aria-expanded') === 'true';
+      Array.from(list.children).slice(3).forEach(function (card) {
+        card.hidden = expanded;
+      });
+      button.setAttribute('aria-expanded', String(!expanded));
+      button.textContent = expanded ? 'Mostrar más' : 'Mostrar menos';
+    });
+
+    const container = el('div', 'cards-container');
+    container.appendChild(list);
+    container.appendChild(button);
+    return container;
+  }
+
   function renderMosaic(images) {
     const list = el('ul', 'mosaic');
     images.forEach(function (img) {
@@ -123,9 +153,7 @@
     } else if (!items.length) {
       wrap.appendChild(el('p', 'notice', 'Sin datos todavía.'));
     } else {
-      const list = el('ul', 'cards');
-      items.forEach(function (item) { list.appendChild(renderCard(item)); });
-      wrap.appendChild(list);
+      wrap.appendChild(renderCards(items, section.id + '-cards'));
     }
     return { node: wrap, items: items };
   }
@@ -186,9 +214,7 @@
     const hopeContainer = document.getElementById('hope-items');
     try {
       const items = (await fetchJson('data/hope.json')).sort(byDateDesc);
-      const list = el('ul', 'cards');
-      items.forEach(function (item) { list.appendChild(renderCard(item)); });
-      hopeContainer.appendChild(list);
+      hopeContainer.appendChild(renderCards(items, 'hope-cards'));
     } catch (e) {
       hopeContainer.appendChild(el('p', 'notice error', 'No se pudieron cargar los datos de esperanza.'));
     }

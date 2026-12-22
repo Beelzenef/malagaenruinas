@@ -304,6 +304,26 @@ nav {
   border-left: 2px solid var(--accent);
 }
 
+.card[hidden] {
+  display: none;
+}
+
+.show-more-button {
+  margin-top: 1rem;
+  padding: 0.5rem 0.875rem;
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 0.25rem;
+  color: var(--text);
+  font: inherit;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.show-more-button:hover {
+  border-color: var(--muted);
+}
+
 .card-date {
   color: var(--muted);
   font-size: 0.8125rem;
