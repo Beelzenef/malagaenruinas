@@ -5,8 +5,6 @@
   --muted: #6b6b66;
   --border: #e3e3df;
   --accent: #b3261e;
-  --wip-bg: #1c1c1a;
-  --wip-text: #fafaf9;
   color-scheme: light;
 }
 
@@ -18,8 +16,6 @@
     --muted: #9a9a94;
     --border: #2c2c2a;
     --accent: #ef6b61;
-    --wip-bg: #e8e8e4;
-    --wip-text: #121211;
     color-scheme: dark;
   }
 }
@@ -31,8 +27,6 @@
   --muted: #9a9a94;
   --border: #2c2c2a;
   --accent: #ef6b61;
-  --wip-bg: #e8e8e4;
-  --wip-text: #121211;
   color-scheme: dark;
 }
 
@@ -71,37 +65,6 @@ a {
   max-width: 72rem;
   margin: 0 auto;
   padding: 0 1.25rem;
-}
-
-/* WIP banner */
-.wip {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 1rem;
-  padding: 0.5rem 1.25rem;
-  background: var(--wip-bg);
-  color: var(--wip-text);
-  font-size: 0.8125rem;
-  letter-spacing: 0.02em;
-}
-
-.wip p {
-  margin: 0;
-}
-
-.wip[hidden] {
-  display: none;
-}
-
-.link-button {
-  background: none;
-  border: 0;
-  padding: 0;
-  color: inherit;
-  font: inherit;
-  text-decoration: underline;
-  cursor: pointer;
 }
 
 /* Header */

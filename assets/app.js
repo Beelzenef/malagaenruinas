@@ -244,18 +244,6 @@
     update();
   }
 
-  function initBanner() {
-    const banner = document.getElementById('wip-banner');
-    try {
-      if (localStorage.getItem('wip-dismissed') === '1') banner.hidden = true;
-    } catch (e) {}
-    document.getElementById('wip-close').addEventListener('click', function () {
-      banner.hidden = true;
-      try { localStorage.setItem('wip-dismissed', '1'); } catch (e) {}
-    });
-  }
-
   initTheme();
-  initBanner();
   init();
 })();
