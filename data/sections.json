@@ -26,5 +26,12 @@
     "description": "Incidencias y alertas en las playas de Málaga y su provincia.",
     "year": 2026,
     "file": "data/2026/beach.json"
+  },
+  {
+    "id": "barrios",
+    "title": "Barrios y servicios",
+    "description": "Denuncias vecinales sobre limpieza, mantenimiento y servicios en los barrios de Málaga.",
+    "year": 2026,
+    "file": "data/2026/barrios.json"
   }
 ]
